@@ -8,6 +8,7 @@ keywords = ["api", "network", "file"]
 categories = ["filesystem", "network-programming", "os"]
 repository = "https://github.com/bytecodealliance/system-interface"
 edition = "2021"
+rust-version = "1.63"
 exclude = ["/.github"]
 
 [dependencies]
