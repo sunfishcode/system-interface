@@ -163,7 +163,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        build: [stable, windows, macos, macos-14, beta, ubuntu-22.04, windows-2022, aarch64-ubuntu]
+        build: [stable, windows, xcode-27, macos-26-intel, macos-26, macos-15-intel, macos-15, beta, ubuntu-22.04, windows-2022, aarch64-ubuntu]
         include:
           - build: stable
             os: ubuntu-latest
@@ -171,11 +171,20 @@ jobs:
           - build: windows
             os: windows-latest
             rust: stable
-          - build: macos
-            os: macos-latest
+          - build: xcode-27
+            os: xcode-27
             rust: stable
-          - build: macos-14
-            os: macos-14
+          - build: macos-26-intel
+            os: macos-26-intel
+            rust: stable
+          - build: macos-26
+            os: macos-26
+            rust: stable
+          - build: macos-15-intel
+            os: macos-15-intel
+            rust: stable
+          - build: macos-15
+            os: macos-15
             rust: stable
           - build: beta
             os: ubuntu-latest
